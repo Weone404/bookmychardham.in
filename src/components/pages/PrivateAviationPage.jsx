@@ -1,3 +1,6 @@
+'use client';
+
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -54,6 +57,14 @@ export function PrivateAviationPage({
   faqTitle = 'Frequently Asked Questions',
   sectionLabel = 'PRIVATE AVIATION SERVICE',
 }) {
+  const [openFaq, setOpenFaq] = useState(null);
+
+  useEffect(() => {
+    if (faqs?.length) {
+      setOpenFaq(faqs[0].question);
+    }
+  }, [faqs]);
+
   return (
     <div className="w-full bg-[#F3E9D0] text-[#6B4E3D]">
       <section className="relative overflow-hidden border-b border-[#A67C52]/20 bg-[#D9C7B8] pt-24 pb-16 lg:pt-32 lg:pb-20">
@@ -332,30 +343,49 @@ export function PrivateAviationPage({
         </section>
       )}
 
-      <section className="mx-auto max-w-7xl px-4 py-18 sm:px-6 md:px-10 lg:px-12 lg:py-24">
+      <section id="faq" className="mx-auto max-w-4xl px-4 py-18 sm:px-6 md:px-10 lg:px-12 lg:py-24" aria-labelledby="faq-heading">
         <div className="mb-10 max-w-2xl">
           <span className="mb-3 block text-[11px] font-bold uppercase tracking-[0.24em] text-[#A67C52]">
             FREQUENTLY ASKED QUESTIONS
           </span>
-          <h2 className="text-3xl font-black uppercase leading-tight text-[#6B4E3D] sm:text-4xl">
+          <h2 id="faq-heading" className="text-3xl font-black uppercase leading-tight text-[#6B4E3D] sm:text-4xl">
             {faqTitle}
           </h2>
         </div>
 
-        <div className="space-y-4">
-          {faqs.map((faq, index) => (
-            <div key={faq.question} className="rounded-sm border border-[#A67C52]/20 bg-[#E6D5C1] p-5">
-              <div className="flex items-start gap-4">
-                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#D9C7B8] text-sm font-black text-[#6B4E3D]">
-                  {index + 1}
-                </div>
-                <div>
-                  <h3 className="text-lg font-black uppercase tracking-tight text-[#6B4E3D]">{faq.question}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#6B4E3D]/80">{faq.answer}</p>
+        <div className="space-y-3">
+          {faqs.map((faq, index) => {
+            const isOpen = openFaq === faq.question;
+            return (
+              <div
+                key={faq.question}
+                className="border-l border-[#A67C52]/55 bg-[#F3E9D0] pl-4 transition-colors duration-200 hover:bg-[#F7EFE4]"
+              >
+                <h3 className="m-0">
+                  <button
+                    type="button"
+                    className="flex w-full items-center justify-between gap-4 py-4 text-left text-base font-bold tracking-[0.02em] text-[#1B2C45] transition-colors duration-200 hover:text-[#0F1E35] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A67C52] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F3E9D0]"
+                    aria-expanded={isOpen}
+                    aria-controls={`faq-panel-${index}`}
+                    onClick={() => setOpenFaq(isOpen ? null : faq.question)}
+                  >
+                    <span className="block leading-relaxed">{faq.question}</span>
+                    <span className={`mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-[#A67C52]/35 bg-white/70 text-[#1B2C45] transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true">
+                      <ChevronRight className="h-3.5 w-3.5" />
+                    </span>
+                  </button>
+                </h3>
+                <div
+                  id={`faq-panel-${index}`}
+                  className={`grid transition-all duration-300 ease-out ${isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
+                >
+                  <div className="overflow-hidden">
+                    <p className="max-w-3xl pb-4 text-[15px] leading-7 text-[#6B4E3D]/85">{faq.answer}</p>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 

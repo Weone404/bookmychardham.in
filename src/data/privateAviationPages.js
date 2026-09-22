@@ -71,13 +71,43 @@ export const privateAviationPages = {
     ],
     useCases: ['Families', 'High-profile travelers', 'Leisure travelers', 'VIP guests', 'Time-sensitive travelers'],
     destinations: ['Delhi', 'Mumbai', 'Dubai', 'Bengaluru', 'Hyderabad', 'Jaipur', 'Goa', 'Dehradun', 'Chandigarh', 'Ahmedabad'],
-    faqs: [
-      { question: 'How does private jet charter work?', answer: 'You share your route, departure window, and passenger requirements. We then coordinate suitable aircraft options and help finalise the charter details before confirmation.' },
-      { question: 'How far in advance should I book a private jet?', answer: 'Popular routes and peak travel periods often benefit from earlier planning. For best flexibility, booking well in advance gives more options around aircraft type and schedules.' },
-      { question: 'Can I choose my departure time?', answer: 'Yes. Private charter travel is generally planned around your preferred departure and arrival schedule rather than a fixed airline timetable.' },
-      { question: 'Can private jets fly between Indian cities?', answer: 'Yes, charter travel can be arranged between major domestic destinations and selected international sectors depending on route feasibility and operational planning.' },
-      { question: 'What information is required for a charter quote?', answer: 'Typical requirements include departure city, destination, travel date, passenger count, preferred timing, and any special requests such as baggage or cabin preferences.' },
-      { question: 'How is private jet charter different from a commercial airline?', answer: 'Private charter focuses on schedule flexibility, convenience, cabin privacy, and route customisation rather than fixed scheduled airline service windows.' },
+        faqs: [
+      {
+        question: "What is the cheapest private jet?",
+        answer: "The cheapest private jet is usually the aircraft that matches the route and passenger count, rather than the largest cabin available. For shorter domestic trips, a light jet or smaller cabin aircraft can be more cost-effective than a midsize or heavy jet. Value depends on aircraft type, flight distance, airport access, and how much positioning or time-saving you need on the trip.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Flying private on a budget usually means matching the aircraft to the trip instead of booking a larger cabin than you need. Shorter routes, flexible dates, and a lighter aircraft category can reduce price significantly. It also helps to plan with a clear route, passenger count, and airport pair so the charter is tailored to the exact travel need rather than a more expensive default option.",
+      },
+      {
+        question: "Are private jets safer?",
+        answer: "Private aviation can be very safe when the aircraft is maintained to the required standards and operated by qualified crews. Safety depends on the operator, pilot experience, aircraft condition, weather, and route planning. A reputable charter provider should be willing to explain maintenance schedules, crew credentials, and flight procedures before you confirm the trip, rather than relying on a blanket claim about safety.",
+      },
+      {
+        question: "What is the difference between a charter plane and a private jet?",
+        answer: "A private jet is the aircraft itself, while a charter plane is the arrangement to hire that aircraft for a specific trip. In practical terms, many charter flights are private jet flights, but the charter service gives you route flexibility, departure control, and a trip designed around your schedule instead of a published airline timetable.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet depends on aircraft type, route distance, flight duration, passenger count, departure airport, airport charges, and repositioning or availability requirements. Timing also matters, as peak travel dates and last-minute requests can increase costs. The most reliable answer is a quote based on your exact route, travel date, and trip profile rather than one fixed price for all journeys.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "It is not automatically cheaper than commercial travel, but it can be more cost-effective in the right scenario. If your priority is speed, direct routing, reduced airport time, and flexibility, private aviation may deliver better value than a commercial itinerary with missed connections or long layovers. Pricing depends on the aircraft, route, number of passengers, and how much convenience you want built into the trip.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when your travel is time-sensitive, confidential, or difficult to fit into a standard commercial schedule. Business travellers, families, and VIP guests often value the reduced waiting, direct routing, and control over timing more than the higher cost. For many trips, the value is less about luxury and more about making the journey more practical and efficient.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Private jet seating varies widely by aircraft type. A light jet may seat around four to six passengers, a midsize jet often seats six to nine, and larger cabin aircraft can cater to ten or more travellers depending on the model and cabin layout. The right aircraft depends on the route, total passenger count, baggage needs, and the comfort level you want for the trip.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "There is no fixed income or net-worth requirement to charter a private aircraft. The relevant consideration is the cost of the specific flight and your requirements, including the aircraft, route, passengers, timing, and airport arrangements. A traveller can request a charter when the trip fits their budget and needs, without meeting a separate wealth threshold.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter Booking', href: '/private-jet-charter-booking' },
@@ -250,12 +280,43 @@ export const privateAviationPages = {
     ],
     useCases: ['Domestic business travel', 'Luxury leisure travel', 'VIP transportation', 'Multi-city itineraries', 'International connections'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Chennai', 'Kolkata', 'Jaipur', 'Goa', 'Dehradun', 'Ahmedabad'],
-    faqs: [
-      { question: 'Can I book a private jet within India?', answer: 'Yes. Private charter routes can be arranged for major domestic city pairs, executive itineraries, and leisure travel depending on the route and timing.' },
-      { question: 'Is private jet travel useful for business meetings?', answer: 'Yes. It helps executives reach multiple destinations or time-sensitive meetings without the constraints of fixed airline schedules.' },
-      { question: 'Can I plan around a departure time that suits my schedule?', answer: 'Yes. This is one of the main advantages of charter travel, especially for stakeholders with tight travel windows.' },
-      { question: 'Is private jet booking suitable for family travel?', answer: 'Yes. For families who want more comfort, privacy, and route control, charter travel can be an efficient option.' },
-      { question: 'What information do I need for a quote?', answer: 'The route, travel date, passenger count, and any baggage or timing details are usually enough to begin the charter consultation.' },
+        faqs: [
+      {
+        question: "Can you buy a seat on a private jet?",
+        answer: "In many cases, you buy the aircraft for the trip rather than a fixed seat on a published service. Whole-aircraft charters are the usual model, but some operators may offer shared or semi-private booking structures in certain markets. The important distinction is that private jet travel is generally arranged around the full itinerary and aircraft usage rather than a conventional airline seat inventory model.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Flying private on a budget usually means choosing the right aircraft for the route and keeping the trip simple. Shorter routes, flexible travel dates, and a smaller cabin aircraft can reduce the cost significantly. A good charter quote also depends on whether the trip is one-way, round-trip, or multi-leg, because route distance and positioning can affect the final cost in India and beyond.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet in India depends on aircraft category, route distance, flight duration, passenger count, departure airport, airport fees, and operational requirements such as positioning. A shorter regional trip can be very different from a cross-country business flight. The most accurate figure comes from a quote based on your exact route, timing, and travel needs rather than a fixed rate.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no standard private jet ticket price because most bookings are priced around the full aircraft and route. A short domestic journey may be quite different from a longer charter with baggage, repositioning, or premium cabin requirements. It is more useful to think in terms of a trip-based quotation than a commercial airline ticket with a published fare.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "Private aviation is not usually cheaper than an airline ticket for a single traveller on a standard route, but it can be more economical when the trip is time-sensitive, involves multiple passengers, or needs direct routing. You are paying for convenience, schedule control, and privacy rather than a fixed commercial fare. The right comparison is the total trip value, not only the headline cost per seat.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "A charter makes sense when flexibility, speed, and route control matter more than the lowest possible fare. For business meetings, family movement, or time-critical travel in India, a private charter can save hours and reduce travel friction. The value comes from a smoother experience, more direct routing, and a trip built around your plan instead of a fixed airline schedule.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Private jets vary by model and cabin layout, but a light jet can usually seat four to six passengers, a midsize aircraft often carries six to nine, and larger models can accommodate ten or more. A booking should match the total passenger count and baggage needs, because the aircraft choice can affect comfort, range, and the practicality of the route.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "There is no fixed income or net-worth requirement to charter a private aircraft in India. The relevant question is whether the cost of the specific flight fits your budget and requirements. Aircraft type, route, passengers, timing, airport charges, and availability all shape the quote, so private travel is arranged around a trip rather than a wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class fares are generally priced per passenger and vary by airline, route, travel date, and availability. Private jet charter is a different service: pricing is usually based on the aircraft and whole trip, including the route, aircraft type, passenger count, timing, airport charges, and any positioning requirements. A private charter quote should not be treated as a first-class ticket price.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter', href: '/private-jet-charter' },
@@ -339,12 +400,47 @@ export const privateAviationPages = {
     ],
     useCases: ['Corporate travel', 'Leadership movements', 'Family travel', 'VIP transport', 'Time-sensitive expeditions'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Chennai', 'Jaipur', 'Goa', 'Dehradun', 'Kolkata', 'Ahmedabad'],
-    faqs: [
-      { question: 'How do I book a charter flight?', answer: 'Share your route, travel date, passenger count, and preferred timing, and the team will recommend suitable options.' },
-      { question: 'Can charter flights be arranged for business trips?', answer: 'Yes. Executive and corporate charter travel is a core use case for flexible and direct aviation planning.' },
-      { question: 'Can I book a charter for a family trip?', answer: 'Yes. Family travel is often well-suited to private flight planning, particularly when convenience and comfort matter.' },
-      { question: 'Do I need to choose a specific aircraft?', answer: 'Not always. The charter team can guide you based on route distance, passenger count, and travel preferences.' },
-      { question: 'Can I add a multi-city route?', answer: 'Yes, subject to route feasibility and operational planning. Private charter can often support multi-leg strategies.' },
+        faqs: [
+      {
+        question: "Can you buy a seat on a private jet?",
+        answer: "Private jet travel is usually booked as a charter or aircraft arrangement, not as a fixed commercial airline seat. Whole-aircraft charters are the common model, while some operators may also offer shared or semi-private options in specific markets. The important distinction is that you are securing a trip profile and aircraft for your route, rather than buying a standard published airline ticket.",
+      },
+      {
+        question: "What is the difference between a charter plane and a private jet?",
+        answer: "A private jet is the aircraft type, while a charter plane is the service of hiring that aircraft for a specific trip. In practice, many charter flights use private aircraft, but the service includes the itinerary planning, aircraft selection, and timing flexibility that a scheduled airline cannot offer. That is why charter travel feels more tailored and route-specific.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "To fly private without overspending, choose the smallest aircraft that suits the trip and be flexible with dates where possible. Shorter routes and direct itineraries can reduce cost, while planning well ahead helps you avoid premium last-minute pricing. The best budget strategy is to match the aircraft to the route, route length, passenger count, and actual travel need instead of booking a larger cabin than necessary.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet depends on the aircraft category, route length, flight duration, airport charges, passenger numbers, and operational factors such as positioning. A short regional charter can carry a very different price from a longer route or a business aircraft trip. The only reliable estimate is a quote built around your exact route, date, and travel requirements.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no standard price because most private jet travel is sold as a trip-based charter rather than a simple per-seat ticket. The final cost depends on the aircraft, route distance, departure airport, timeline, and whether you need baggage or repositioning support. In other words, the quote is shaped by the whole journey, not by a fixed fare chart.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "It is not necessarily cheaper than commercial first-class travel, but it can be a better value when time, flexibility, and direct routing matter. For travellers with a fixed schedule, commercial service may be more cost-efficient. For time-sensitive trips, a private charter can avoid long transfers and missed connections, which may justify the premium for the journey.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when the journey needs discretion, control, or time savings that a scheduled airline cannot provide. For executive teams, families, or time-critical trips, the benefit is often the reduced travel friction and predictable timing. If your goal is to reach the destination with minimal waiting and more control over the schedule, a charter can offer real practical value.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "A light private jet often seats four to six passengers, a midsize jet may hold six to nine, and larger aircraft can carry ten or more depending on layout. Seating always depends on the aircraft model, baggage needs, and whether the cabin is configured for comfort or maximum passenger capacity. The right aircraft depends on the number of travellers and the route you need to cover.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class travel is priced per passenger by the airline, route, travel date, and seat availability. It is separate from charter flight booking, where the quote is normally based on the aircraft and complete trip. Private charter pricing can depend on aircraft type, route distance, passengers, timing, airport charges, and positioning, so it should not be presented as a first-class fare.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "You do not need to meet a fixed income or net-worth threshold to charter an aircraft. The practical consideration is whether the quoted flight fits your budget and travel requirements. Charter cost depends on the aircraft, route, passenger count, flight timing, departure airport, availability, and operational needs, so the decision is based on the specific trip rather than a wealth test.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter', href: '/private-jet-charter' },
@@ -428,12 +524,47 @@ export const privateAviationPages = {
     ],
     useCases: ['Executive travel', 'Leisure trips', 'VIP movement', 'Conference travel', 'Multi-city operations'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Chennai', 'Kolkata', 'Jaipur', 'Goa', 'Dubai', 'Ahmedabad'],
-    faqs: [
-      { question: 'What is aircraft charter service?', answer: 'It is a private aviation arrangement where aircraft are hired for a specific route and trip plan rather than booked on a fixed scheduled service.' },
-      { question: 'How do I choose the right aircraft?', answer: 'Aircraft selection is usually based on route distance, passenger needs, and required comfort or timing for the trip.' },
-      { question: 'Is aircraft charter suitable for corporate travel?', answer: 'Yes. Many businesses use charter services for leadership movement, team travel, and time-critical operations.' },
-      { question: 'Can charter flights be planned across different cities?', answer: 'Yes. Multi-city and route-specific arrangements can be coordinated depending on operational feasibility.' },
-      { question: 'What information is needed for a quote?', answer: 'Route, travel date, passenger count, and any specific timing or cabin requirements are typically enough to begin the planning conversation.' },
+        faqs: [
+      {
+        question: "What is the difference between a charter plane and a private jet?",
+        answer: "A charter plane is the travel service of hiring an aircraft, while a private jet is the aircraft category itself. In many aircraft charter service itineraries across India, the charter flight is being arranged using a private jet, but what matters is the flexibility of the trip: the route, departure time, and aircraft choice are built around your specific travel need rather than a commercial timetable.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Flying private on a budget usually means choosing a route-matched aircraft and being flexible with dates or departure times. Shorter flights, fewer extra legs, and a smaller cabin aircraft can reduce cost without sacrificing much comfort. In India, charter pricing also varies by departure airport, availability, and positioning costs, so a well-planned itinerary is often more efficient than booking a larger aircraft by default.",
+      },
+      {
+        question: "Are private jets safer?",
+        answer: "Private aviation can be a very safe form of travel when the operator follows maintenance requirements, uses qualified crews, and plans routes within operational limits. Safety depends on the aircraft condition, pilot experience, weather, and the overall trip planning. A reputable aircraft charter provider should be able to confirm these standards before you commit to a booking.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet depends on aircraft type, route distance, flight duration, passenger count, airport fees, and repositioning or scheduling needs. A short charter within India can vary significantly from a longer flight with more passengers or a premium cabin requirement. A route-specific quote is the most reliable way to understand the actual cost of the trip.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no average private jet ticket because these journeys are usually priced as whole-aircraft charters rather than commercial airline fares. The total cost is shaped by the aircraft, route, passenger count, departure airport, and availability. That makes it more practical to quote the trip as a charter package than to compare it to a published airline ticket price.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "It is not automatically cheaper than commercial travel, but it can be a sensible option when time and convenience are worth more than a standard fare. Private aviation usually gives you direct routing, reduced waiting, and flexibility that a scheduled airline cannot match. The final value depends on the aircraft, number of passengers, route, and how much schedule control the trip needs.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when your trip is time-sensitive, includes business priorities, or benefits from direct travel and privacy. For executive travel, family itineraries, or multi-city movement in India, the value is often the time saved and reduced travel friction. The decision is less about luxury and more about how efficiently the journey supports your plans.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Private jet seating varies by aircraft size. A light jet commonly seats four to six travellers, a midsize jet may seat six to nine, and larger cabin models can accommodate ten or more passengers depending on layout and baggage requirements. The best aircraft depends on the total group size, comfort expectations, and how far you need to travel.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "There is no fixed income or net-worth requirement to use aircraft charter services in India. The relevant consideration is the cost of the specific flight and the traveller's requirements. A quote reflects factors such as aircraft type, route, passengers, timing, departure airport, availability, and positioning, so eligibility is not determined by a separate wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class fares are normally charged per passenger and vary by airline, route, travel date, and availability. Aircraft charter is different: private flight pricing is generally based on the aircraft and complete trip, with the route, passengers, aircraft type, timing, airport charges, and positioning affecting the quote. The two services should be compared carefully rather than treated as the same fare product.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter', href: '/private-jet-charter' },
@@ -517,12 +648,43 @@ export const privateAviationPages = {
     ],
     useCases: ['Executive travel', 'Leisure trips', 'VIP movement', 'Team travel', 'Time-sensitive arrivals'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Jaipur', 'Goa', 'Chennai', 'Dehradun', 'Kolkata', 'Dubai'],
-    faqs: [
-      { question: 'What is private jet hire?', answer: 'It is the process of arranging a private aircraft for a trip based on your route, passenger, and timing requirements.' },
-      { question: 'Can private jet hire be used for corporate travel?', answer: 'Yes. It is commonly used for leadership movement, client meetings, and executive itineraries.' },
-      { question: 'Can I choose a departure time?', answer: 'Yes. One of the advantages is the ability to align travel with your preferred schedule.' },
-      { question: 'Is it suitable for family travel?', answer: 'Yes. Family travelers often find charter travel more comfortable and flexible than fixed commercial schedules.' },
-      { question: 'What information do I need to begin?', answer: 'A route, date, passenger count, and any travel priorities are usually enough to start the planning conversation.' },
+        faqs: [
+      {
+        question: "What is the cheapest private jet?",
+        answer: "The cheapest private jet is normally the smallest aircraft that can handle the trip without unnecessary cabin space or extra costs. Shorter routes, smaller passenger groups, and flexible travel dates often make light jets or similar aircraft a more economical choice. The actual value depends on route distance, departure airport, availability, and whether the itinerary needs repositioning support.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Private travel is often more affordable when you match the aircraft to the trip rather than booking a larger cabin than necessary. Shorter flights, flexible dates, and direct routing can reduce costs, while a clear trip brief helps the operator plan a quote that fits the actual journey. It is usually better to optimise the aircraft, route, and passenger count than to chase a generic low-cost private flight promise.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet depends on aircraft type, route distance, flight duration, passenger count, departure airport, and any repositioning or scheduling requirements. Airport fees and timing can also influence the quote, especially for peak travel periods or last-minute bookings. A route-specific quotation remains the most reliable way to understand the cost of private jet hire.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no standard ticket price because private jet bookings are usually arranged as whole-aircraft charters instead of published airline fares. The quote is shaped by the aircraft, route, date, passenger count, and operational needs. That is why a more useful comparison is the final charter cost for your specific itinerary rather than an industry-wide average.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "It is not always cheaper than commercial air travel, but it can make financial sense when you value time, comfort, and schedule control. For short, direct, or time-sensitive trips, private aviation may reduce missed connections and waiting time enough to offset the higher spend. As with any premium travel option, the real comparison is the complete trip value, not just the ticket price.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when flexibility and direct routing matter more than the lowest possible fare. For executive meetings, family travel, or last-minute plans, the time saved and reduced friction can make a clear difference. When the trip is built around your personal schedule, a charter often feels like a practical and efficient choice rather than a purely luxury purchase.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Private jets come in several sizes. A light jet often seats four to six people, a midsize aircraft may accommodate six to nine, and larger models can carry ten or more depending on model and cabin configuration. The correct aircraft depends on how many passengers you need to carry, how much baggage you have, and how comfortable the cabin should feel for the trip.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "There is no fixed income or net-worth requirement to hire a private aircraft. The relevant consideration is whether the cost of the specific private jet hire fits your budget and requirements. Aircraft type, route, passengers, flight duration, timing, airport charges, availability, and repositioning can all affect the quote, so the decision is based on the trip rather than a wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class fares are generally priced per passenger and depend on the airline, route, travel date, and seat availability. Private jet hire is a separate service, with pricing usually based on the aircraft and full trip. Its quote can depend on aircraft type, route distance, passengers, timing, airport charges, and positioning, so private charter should not be described as a first-class ticket.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter', href: '/private-jet-charter' },
@@ -606,12 +768,47 @@ export const privateAviationPages = {
     ],
     useCases: ['CEOs & founders', 'Executive meetings', 'Investor and client meetings', 'Short-notice business travel', 'Multi-city executive schedules', 'Executive site visits', 'Time-sensitive corporate appointments', 'Smaller executive groups'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Gurugram', 'Pune', 'Ahmedabad', 'Jaipur', 'Dubai', 'Goa'],
-    faqs: [
-      { question: 'Is business jet charter useful for executive travel?', answer: 'Yes. It helps leadership teams travel on time, with more route and schedule flexibility than scheduled commercial flights.' },
-      { question: 'Can I fly between multiple cities in one trip?', answer: 'Yes. Multi-city itineraries are a common application for business charter planning.' },
-      { question: 'Does business jet charter improve time efficiency?', answer: 'It often helps by removing fixed airline schedules and reducing time lost in routing and transfers.' },
-      { question: 'Can I book for a team?', answer: 'Yes. Executive teams and project groups can be coordinated on the same route when the travel profile supports it.' },
-      { question: 'What information do I need for a quote?', answer: 'Route details, dates, passenger count, and preferred travel timing usually provide the starting point for a charter discussion.' },
+        faqs: [
+      {
+        question: "What is the cheapest private jet?",
+        answer: "The cheapest private jet is usually a smaller aircraft matched to the trip rather than a larger executive cabin. Short regional routes and smaller passenger groups often work well on light or entry-level business aircraft, while larger cabins become necessary for longer flights or more travellers. The best value is usually found by matching the aircraft to the route, timing, and passenger needs rather than choosing the biggest option on the market.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Business travellers can keep private aviation more cost-conscious by choosing a smaller aircraft, keeping travel dates flexible, and planning direct routes that avoid unnecessary positioning. If the trip is short or includes only a few passengers, a light or midsize cabin can provide the value without paying for extra capacity. Budgeting in private aviation is really about selecting the most suitable aircraft for the itinerary rather than choosing a premium cabin unnecessarily.",
+      },
+      {
+        question: "Are private jets safer?",
+        answer: "Private jets can be very safe when the aircraft is properly maintained and operated by qualified crews. Safety depends on the operator, aircraft condition, pilot experience, weather conditions, and the quality of route planning. For a business charter, it is sensible to review maintenance standards, crew credentials, and operating procedures before confirming any trip, rather than relying on broad assumptions.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The price to hire a private jet depends on aircraft type, route, distance, flight duration, passenger numbers, departure airport, and any repositioning or availability constraints. Business jet charters may also involve scheduling around meeting times or airport access, which can influence the quote. Because every route is unique, a trip-specific quotation is more reliable than a fixed everyday rate.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no single average private jet ticket because these trips are generally sold as direct aircraft charters shaped around the entire trip. The cost can vary widely based on route, aircraft size, passenger count, and seasonal availability. For business travel, it is more practical to compare the charter cost for a specific flight plan than to use a generic ticket benchmark.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "Private aviation can be more cost-efficient than commercial travel when the trip is time-sensitive, involves multiple passengers, or requires direct routing that avoids airport delays and missed connections. For a single traveller on a routine route, commercial airlines often remain cheaper. In business travel, the comparison is usually about total trip value, schedule control, and time saved rather than a simple headline fare.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when the trip supports a critical meeting, a tight schedule, or a high-value route where time matters more than the lowest-ticket cost. Executive travellers often value direct access, privacy, and a schedule built around their day. The benefit is not just comfort but operational efficiency, which can make a real difference for time-sensitive business movement.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Seating depends on the aircraft, but a light business jet may carry around four to six passengers, a midsize cabin often seats six to nine, and larger aircraft can handle ten or more passengers. The final choice depends on passenger count, baggage needs, route distance, and the comfort level needed for the executive trip.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "Business travellers do not need to meet a fixed income or net-worth requirement to charter a private aircraft. The relevant consideration is the cost of the specific business trip and its requirements. Aircraft category, route, passenger group, timing, airport charges, availability, and positioning determine the quote, so charter decisions are based on itinerary value and budget rather than a wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class travel is normally priced per passenger and depends on the airline, route, date, and seat availability. A business jet charter is different: its price is generally based on the aircraft and complete trip, including aircraft type, route, passengers, timing, airport charges, and positioning. A corporate charter quote therefore should not be represented as a commercial first-class fare.",
+      },
     ],
     internalLinks: [
       { label: 'Corporate Jet Charter', href: '/corporate-jet-charter' },
@@ -839,14 +1036,51 @@ export const privateAviationPages = {
     ],
     useCases: ['Delhi-based corporate travel', 'Executive delegations', 'VIP airport transfers', 'Luxury family travel', 'Multi-city route planning'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Chennai', 'Jaipur', 'Goa', 'Kolkata', 'Dehradun', 'Dubai'],
-    faqs: [
-      { question: 'Can I arrange a private jet from Delhi?', answer: 'Yes. Delhi is a strong base for charter planning, especially for executive, luxury, and time-sensitive travel.' },
-      { question: 'How much in advance should I book a private jet from Delhi?', answer: 'Popular routes and peak travel periods benefit from earlier planning, but charter requests can usually be shaped around your route and timing priorities once the trip requirements are clear.' },
-      { question: 'Which cities are commonly served from Delhi?', answer: 'Popular Delhi charter routes include Mumbai, Bengaluru, Hyderabad, Jaipur, Goa, Dehradun, and other major business and leisure destinations across India.' },
-      { question: 'Is private jet charter good for business travel from Delhi?', answer: 'Yes. It is a highly practical option for leadership meetings, client visits, and time-sensitive business movement.' },
-      { question: 'Can I fly to other Indian cities from Delhi?', answer: 'Yes. Private charter travel can be arranged between Delhi and several major Indian destinations.' },
-      { question: 'What information do you need for a quote?', answer: 'Your route, travel date, passenger count, and timing preference are usually enough to start the conversation.' },
-      { question: 'Can it be used for VIP travel?', answer: 'Yes. Private charter is often used for VIP and high-profile movement due to privacy and timing flexibility.' },
+        faqs: [
+      {
+        question: "What is the cheapest private jet?",
+        answer: "The cheapest private jet is usually one that suits the trip rather than the largest or most luxurious cabin available. For Delhi-to-city routes or short domestic flights, a light jet or smaller business aircraft can be the most cost-effective option. Pricing still depends on aircraft availability, distance, route, departure airport, and how much repositioning is needed to make the flight work efficiently.",
+      },
+      {
+        question: "Can you buy a seat on a private jet?",
+        answer: "Private jet travel is most often sold as a charter or aircraft booking rather than a standard seat on a published route. Whole-aircraft charters are the usual model, though some operators may offer shared or semi-private flight structures in certain markets. The main point is that you are usually paying for the trip and aircraft usage rather than a traditional airline seat with fixed inventory.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "To keep a private charter more affordable, choose the right aircraft size for the route and travel date, and keep the trip as direct as possible. A smaller aircraft can make a lot of sense for shorter journeys from Delhi or other Indian cities, especially when passenger counts are modest. Flexible timing and careful route planning often make a bigger difference than simply booking the biggest cabin on the market.",
+      },
+      {
+        question: "Are private jets safer?",
+        answer: "Private aviation can be a safe and controlled mode of travel when the aircraft is well maintained and operated by experienced crews. Safety depends on the operator, aircraft upkeep, route planning, and weather conditions. A reputable charter provider should be able to explain safety procedures and maintenance standards clearly before you confirm the flight, rather than relying on vague reassurance.",
+      },
+      {
+        question: "What is the difference between a charter plane and a private jet?",
+        answer: "A private jet is the aircraft itself, while a charter plane is the arrangement to hire that aircraft for a specific trip. In Delhi and other Indian markets, charter travel often means you book a specific aircraft for your route and timing, with more flexibility than a scheduled airline timetable provides. The charter makes the trip tailored to your needs rather than locked to a published commercial pattern.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet out of Delhi depends on aircraft type, route, flight duration, number of passengers, and airport fees. Positioning requirements, fuel, and schedule timing can also affect the quote. Since every trip is different, the most accurate figure is a charter quote built around your exact route, timing, and passenger profile.",
+      },
+      {
+        question: "How much is an average private jet ticket?",
+        answer: "There is no one-size-fits-all private jet ticket because the trip is usually priced as a charter, not a standard commercial fare. Journey cost depends on distance, aircraft category, departure airport, and whether you need a one-way journey or a return. For Delhi-based travel, it is more useful to compare the charter cost for your route than to look for a generic per-seat figure.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "Chartering is worth it when you need time savings, direct travel, or a schedule built around your plans rather than airline timetables. For executive travel, family movement, or a time-sensitive itinerary around Delhi or elsewhere in India, the value often lies in reduced waiting and more control over the trip. The benefit is usually practical rather than simply indulgent.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Seating varies by aircraft, but light jets often carry four to six passengers, midsize jets typically seat six to nine, and larger aircraft can handle ten or more depending on cabin layout. For Delhi departures or India routes, the best aircraft depends on the passenger count, baggage, and the route length you need to cover comfortably.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "There is no fixed income or net-worth requirement to charter a private aircraft from Delhi or elsewhere in India. The practical consideration is whether the specific flight fits your budget and requirements. The quote depends on aircraft type, route, passengers, timing, departure airport, availability, and positioning, so private travel is based on the itinerary rather than a wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class fares are priced per passenger and vary with the airline, route, travel date, and seat availability. Private jet charter from Delhi is a different service, generally priced around the aircraft and complete trip. Aircraft type, route distance, passengers, timing, airport charges, and positioning can affect the charter quote, so it should not be presented as a first-class ticket price.",
+      },
     ],
     internalLinks: [
       { label: 'Private Jet Charter', href: '/private-jet-charter' },
@@ -930,12 +1164,47 @@ export const privateAviationPages = {
     ],
     useCases: ['Larger leadership groups', 'Employee and team movement', 'Board meetings', 'Corporate delegations', 'Project teams', 'Conferences and events', 'Group site visits', 'Multi-location corporate operations', 'Scheduled organisational travel', 'Coordinated team movement'],
     destinations: ['Delhi', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Chennai', 'Kolkata', 'Ahmedabad', 'Jaipur', 'Goa', 'Dubai'],
-    faqs: [
-      { question: 'Can corporate jet charter support leadership travel?', answer: 'Yes. It is designed for executives and management teams needing a more time-efficient and premium travel option.' },
-      { question: 'How is corporate charter different from regular travel?', answer: 'The planning is built around the business purpose, schedule, and travel priorities rather than fixed public flight timings.' },
-      { question: 'Can it support multi-city business itineraries?', answer: 'Yes. Multi-stop corporate routing is a common charter application when business activities are spread across different destinations.' },
-      { question: 'Is it suitable for site visits?', answer: 'Yes. It is often used for project reviews, inspections, and operational trips where schedule control matters.' },
-      { question: 'How do I request a quote?', answer: 'Start with your route, date, passenger count, and trip purpose so the charter team can align aircraft and timing recommendations.' },
+        faqs: [
+      {
+        question: "Can you buy a seat on a private jet?",
+        answer: "Private jet travel is usually organised as a whole-aircraft charter rather than a regular seat purchase on a scheduled airline. In some markets, there may also be shared or semi-private options, but most corporate bookings are arranged around the itinerary, route, aircraft type, and passenger profile. That means your quote is tied to the trip as a whole rather than a fixed commercial fare.",
+      },
+      {
+        question: "How to fly private on a budget?",
+        answer: "Corporate travellers can keep private aviation costs under control by right-sizing the aircraft, keeping the route direct, and choosing flexible departure windows where possible. Matching the aircraft to the number of passengers and distance often saves money compared with booking a larger cabin or adding unnecessary routing. It is usually more effective to optimise the trip design than to chase a vague low-cost private jet claim.",
+      },
+      {
+        question: "Are private jets safer?",
+        answer: "Private aviation can be a safe and highly controlled travel option when the operator meets maintenance and crew standards. Safety depends on aircraft upkeep, pilot experience, weather, and trip planning, so it is wise to review the provider's operating practices before booking. For executive travel, this due diligence can be as important as the aircraft itself.",
+      },
+      {
+        question: "What is the difference between a charter plane and a private jet?",
+        answer: "A charter plane is the service of hiring an aircraft for a specific trip, while a private jet is the aircraft type itself. For business travel, the key advantage is that the charter is planned around your route, timing, and passenger requirements instead of a fixed airline schedule. That creates a more flexible and route-specific experience for meetings, executive movement, and group travel.",
+      },
+      {
+        question: "How much to hire a private jet?",
+        answer: "The cost to hire a private jet depends on aircraft category, route length, flight duration, departure airport, passenger load, and any positioning or availability needs. Corporate charters may also include flexible scheduling around meetings or multi-city itineraries, which can affect the quote. The most accurate answer is a charter estimate based on the exact trip requirement, not a flat benchmark.",
+      },
+      {
+        question: "Is it cheaper to take a private plane?",
+        answer: "It is not usually cheaper than a commercial flight for a single traveller on a standard route, but it can offer better value when time, privacy, and direct routing matter. For executive teams or time-sensitive business travel, private aviation can reduce travel friction, keep schedules intact, and simplify the day around meetings. The value is often in operational efficiency rather than a lower fare alone.",
+      },
+      {
+        question: "Is it worth it to charter a plane?",
+        answer: "A charter can be worth it when the trip is tied to time-critical meetings, leadership movement, or a schedule that a commercial airline cannot support well. Corporate travellers often value privacy, direct routes, and the ability to move when needed rather than according to fixed timetables. For these use cases, the real benefit is more control over the trip and less wasted travel time.",
+      },
+      {
+        question: "How many seats are in a private jet?",
+        answer: "Private jets vary by model, but a light jet generally seats four to six passengers, a midsize jet often caters to six to nine, and larger aircraft can carry ten or more. For executive and group travel, the aircraft should match the passenger count, baggage needs, and cabin comfort expectations. This is one of the main reasons private charter planning is tailored rather than standardised.",
+      },
+      {
+        question: "How rich to fly privately?",
+        answer: "Corporate travellers do not need to meet a fixed income or net-worth requirement to charter a private aircraft. The relevant consideration is the cost of the specific flight and the business requirements it must support. Aircraft type, route, passenger count, timing, airport charges, availability, and positioning shape the quote, so the decision is based on the itinerary and budget rather than a wealth threshold.",
+      },
+      {
+        question: "How much is it to fly 1st class?",
+        answer: "Commercial first-class fares are generally priced per passenger according to the airline, route, travel date, and availability. Corporate jet charter is a separate service whose pricing is usually based on the aircraft and complete trip. The quote can depend on aircraft type, route, passengers, timing, airport charges, and positioning, so a private charter should not be treated as a first-class airline fare.",
+      },
     ],
     internalLinks: [
       { label: 'Business Jet Charter', href: '/business-jet-charter' },
