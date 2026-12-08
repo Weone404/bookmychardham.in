@@ -1,6 +1,7 @@
 import Client from './Client';
 import { pageMetadata } from '../../lib/site';
 import { JsonLd } from '../../components/JsonLd';
+import { SisterSiteLinks } from '../../components/SisterSiteLinks';
 import {
   graph, organizationSchema, webPageSchema, breadcrumbSchema, serviceSchema,
 } from '../../lib/schema';
@@ -32,6 +33,7 @@ export default function Charter() {
         ])}
       />
       <Client />
+      <SisterSiteLinks />
     </>
   );
 }

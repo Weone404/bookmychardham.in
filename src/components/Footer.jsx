@@ -110,6 +110,12 @@ export const Footer = ({ onNavigate }) => {
             >
               Helicopter Charter Services
             </button>
+            <a
+              href="https://bookmycharter.in"
+              className="text-left text-[#A67C52] hover:text-[#6B4E3D] transition-colors py-0.5 font-semibold"
+            >
+              Book My Charter: jets &amp; helicopters across India ↗
+            </a>
           </div>
 
           {/* Col 5: Travel Guides */}
